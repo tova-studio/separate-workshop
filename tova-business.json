@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-12-01T00:50:58.458Z",
+  "slug": "separateworkshop",
+  "name": "Separate Workshop",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Mechanics & car repair",
+    "niche": "mechanics & car repair",
+    "group": "Retail & automotive"
+  },
+  "contact": {
+    "phone": "+6434214214",
+    "email": "info@separateworkshop.co.nz",
+    "address": "26 Walker St, Christchurch"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/1388360347692530",
+    "instagram": "https://www.instagram.com/separateworkshop"
+  },
+  "about": {},
+  "before": {
+    "url": "http://separateworkshop.co.nz/",
+    "domain": "separateworkshop.co.nz",
+    "finalUrl": "http://separateworkshop.co.nz/",
+    "title": "Separate Workshop",
+    "pages": 1,
+    "score": 49,
+    "assessedAt": "2026-11-30T12:45:57.348Z",
+    "issues": [
+      {
+        "id": "no-https",
+        "title": "Not served over HTTPS",
+        "evidence": "Final URL is http://separateworkshop.co.nz/. Browsers label this site \"Not secure\"."
+      },
+      {
+        "id": "no-contact-path",
+        "title": "No easy way to get in touch",
+        "evidence": "No tap-to-call link and no enquiry form on the homepage."
+      },
+      {
+        "id": "no-meta-desc",
+        "title": "No search description",
+        "evidence": "No meta description, so Google chooses random page text for search results."
+      },
+      {
+        "id": "no-schema",
+        "title": "No local-business search markup",
+        "evidence": "No structured data, so Google has less to show for the business."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/separate-workshop/",
+    "repoUrl": "https://github.com/tova-studio/separate-workshop",
+    "generator": "claude",
+    "accent": "#ff7f50",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-12-01T00:50:58.458Z"
+  }
+}
